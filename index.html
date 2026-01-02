@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>משפחות כלים - קורס טכנולוגיות למידה עכשוויות</title>
+
+  <!-- Bootstrap RTL  -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.rtl.min.css"
+    integrity="sha384-DOXMLfHhQkvFFp+rWTZwVlPVqdIhpDVYT9csOnHSgWQWPX0v5MCGtjCJbY6ERspU" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header / Masthead -->
+  <header class="sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg bg-brand navbar-dark" dir="rtl">
+      <div class="container">
+
+        <a class="navbar-brand d-flex flex-column" href="#">
+          <span class="h3 mb-0 fw-bold text-on-brand">משפחות כלים</span>
+          <span class="small text-on-brand">קורס טכנולוגיות למידה עכשוויות</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+            <li class="nav-item">
+              <a class="nav-link text-on-brand active" aria-current="page" href="#intro">מבוא</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-on-brand" href="#techniques">משפחות הכלים</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-on-brand" href="#quiz">שאלות לתרגול</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <!-- Intro Section -->
+    <section id="intro" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <!-- Text column -->
+          <div class="col-12 col-lg-6">
+            <header class="mb-3">
+              <h2 class="h3 mb-1">שלום<span id="learner-name"></span>!</h2>
+            </header>
+
+            <p class="mb-0">
+              עולם הלמידה משתנה בקצב מסחרר. כדי להישאר רלוונטיים, עלינו להכיר את הטכנולוגיות המרכזיות שמעצבות את התחום. בעמוד זה נסקור 7 משפחות כלים חיוניות - ונלמד כיצד לשלב אותן בעבודה היומיומית.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <a class="btn btn-success btn-lg" href="#techniques" aria-label="התחלת למידה: מעבר לרשימת משפחות הכלים">
+            התחלת למידה
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    
+    <section class="py-3 bg-light">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8">
+            <div class="input-group">
+              <input type="text" id="searchInput" class="form-control" placeholder="חיפוש נושא (למשל: בינה מלאכותית)..." aria-label="חיפוש">
+              <button class="btn btn-brand" type="button" id="searchBtn">חיפוש</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="techniques" class="py-5" dir="rtl">
+      <div class="container">
+        <header class="mb-5 text-center">
+          <h2 class="h3 fw-bold">7 משפחות הכלים</h2>
+        </header>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="assets/LXP.jpg" class="card-img-top rounded-top" alt="חווית למידה" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">חווית למידה</h5>
+                <p class="card-text flex-grow-1">כלים ומתודולוגיות שנועדו להפוך את הלומד לפעיל ומעורב בתהליך. הקטגוריה כוללת שימוש במשחוק (Gamification), אינטראקטיביות וסימולציות כדי ליצור עניין ולהגביר מוטיבציה.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="assets/COMM.jpg" class="card-img-top rounded-top" alt="מערכות תקשורת" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">מערכות תקשורת</h5>
+                <p class="card-text flex-grow-1">פלטפורמות המאפשרות תקשורת סינכרונית (כמו זום) וא-סינכרונית (כמו פורומים) בין לומדים למרצים. כלים אלו מגשרים על פערים גיאוגרפיים ויוצרים נוכחות חברתית.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="assets/SHAREE.jpg" class="card-img-top rounded-top" alt="כלים שיתופיים" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">כלים שיתופיים</h5>
+                <p class="card-text flex-grow-1">יישומים דיגיטליים המעודדים עבודת צוות, סיעור מוחות ושיתוף ידע בזמן אמת (כגון לוחות שיתופיים ומסמכי Google). הכלים מאפשרים יצירת תוצרים משותפים.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="assets/CONTENT.jpg" class="card-img-top rounded-top" alt="פיתוח תוכן" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">פיתוח תוכן</h5>
+                <p class="card-text flex-grow-1">כלי מחבר (Authoring Tools) ותוכנות ליצירה ועריכה של נכסי למידה, החל מסרטונים ועריכה גרפית ועד לומדות מורכבות. המטרה היא להפוך תוכן פדגוגי לתוצר ויזואלי ונגיש.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src= "assets/TREAS.jpg" class="card-img-top rounded-top" alt="אוצרות תוכן" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">אוצרות תוכן</h5>
+                <p class="card-text flex-grow-1">תהליך איתור, סינון, ארגון והקשר של מידע קיים ואיכותי ברשת. שימוש בכלים לאוצרות מאפשר להתמודד עם עומס המידע ולהנגיש רק את המקורות הרלוונטיים.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="assets/AIi.jpg" class="card-img-top rounded-top" alt="בינה מלאכותית" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">בינה מלאכותית</h5>
+                <p class="card-text flex-grow-1">שילוב טכנולוגיות Generative AI ליצירת תוכן מהיר (טקסט, תמונה ווידאו) ולשיפור תהליכי הלמידה. הכלים מאפשרים פרסונליזציה, אוטומציה וסיוע חכם.</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+              <img src= "assets/LMS.jpg" class="card-img-top rounded-top" alt="ניהול למידה" style="height: 200px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">ניהול למידה (LMS)</h5>
+                <p class="card-text flex-grow-1">מערכות LMS (כגון Moodle) המיועדות לניהול, מעקב ובקרה אחר ההכשרות בארגון. כלים אלו מרכזים נתונים ומספקים תמונת מצב מלאה (Analytics).</p>
+                <button type="button" class="btn btn-success w-100 mt-3">קרא עוד</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Quiz Section as a FORM -->
+    <section id="quiz" class="py-5">
+      <div class="container">
+        <header class="mb-4">
+          <h2 class="h3 mb-1">שאלות לתרגול</h2>
+          <p id="quiz-help" class="mb-0 small">ענו על השאלות, בסיום לחצו על כפתור הבדיקה</p>
+        </header>
+
+        <form id="quiz-form" action="#" method="post" aria-describedby="quiz-help"
+          aria-describedby="quiz-help required-note">
+          <p id="required-note" class="small text-danger mt-2">* כל הסעיפים חובה</p>
+
+          <div class="vstack gap-4">
+
+            <!-- Q1: Multiple choice (radios) -->
+            <article class="p-3 border rounded-3 bg-white">
+              <h3 class="h5" id="q1-title">1) חד-ברירה</h3>
+              <p class="mb-2">
+                מעצב למידה החליט לא לייצר תוכן חדש מאפס, אלא לאתר סרטוני TED קיימים, לסנן אותם ולהנגיש אותם ללומדים בהקשר הנכון. לאיזו משפחת כלים משתייכת פעולה זו?
+                <span class="text-danger" aria-hidden="true">*</span><span class="visually-hidden">שדה חובה</span>
+              </p>
+              <fieldset aria-labelledby="q1-title">
+                <legend class="visually-hidden">בחירת אפשרות</legend>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="q1" id="q1a" value="a" required>
+                  <label class="form-check-label" for="q1a">א. פיתוח תוכן (Content Development)</label>
+                </div>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="q1" id="q1b" value="b">
+                  <label class="form-check-label" for="q1b">ב. אוצרות תוכן (Content Curation)</label>
+                </div>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="q1" id="q1c" value="c">
+                  <label class="form-check-label" for="q1c">ג. מערכות תקשורת (Communication Systems)</label>
+                </div>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="q1" id="q1d" value="d">
+                  <label class="form-check-label" for="q1d">ד. חווית למידה (Learning Experience)</label>
+                </div>
+
+              </fieldset>
+            </article>
+
+
+            <!-- Q2: Numeric (open) -->
+            <article class="p-3 border rounded-3 bg-white">
+              <h3 class="h5" id="q2-title">2) מענה פתוח מספרי</h3>
+              <label class="form-label" for="q2input">מתוך 7 משפחות הכלים שהוצגו בעמוד, כמה מהן יצא לך כבר ליישם בפועל במסגרת העבודה או הלימודים?
+                <span class="text-danger" aria-hidden="true">*</span><span class="visually-hidden">שדה חובה</span>
+              </label>
+              <input type="number" id="q2input" name="q2" class="form-control" min="0" step="1" inputmode="numeric"
+                aria-describedby="q2-hint" placeholder="הקלד/י מספר שלם" required aria-required="true"
+                style="direction: rtl;">
+            </article>
+
+            <!-- Q3: text input -->
+            <article class="p-3 border rounded-3 bg-white" dir="rtl" lang="he">
+              <h3 class="h5" id="q4-title">3) טקסט חופשי</h3>
+
+              <label class="form-label" for="q4input">
+                בחר באחת ממשפחות הכלים ותאר בקצרה (1-2 משפטים) רעיון ליישום שלה בפרויקט עתידי או נוכחי שלך.<span class="text-danger" aria-hidden="true">*</span>
+                <span class="visually-hidden">שדה חובה</span>
+              </label>
+              <textarea id="q4input" name="q4" class="form-control" placeholder="הקלד/י תשובה (מקסימום 1000 תווים)"
+                minlength="30" maxlength="1000" required aria-required="true"
+                aria-describedby="q4-hint q4-count q4-error" rows="6"></textarea>
+              <div id="q4-hint" class="form-text">
+                יש להזין לפחות 30 תווים ולא יותר מ־1000 תווים.
+              </div>
+            </article>
+          </div>
+        </form>
+      </div>
+    </section>
+    
+    <!-- Learning Completion Section -->
+    <section id="completion" class="py-5 bg-light border-top">
+      <div class="container">
+        <div class="d-flex flex-column gap-3 align-items-center">
+
+          <button id="btn-finalize" class="btn btn-brand btn-lg px-5">
+            הגשת התשובות
+          </button>
+
+          <p id="msg-success" class="text-success fw-bold d-none mb-0">
+            התשובות נשלחו בהצלחה.
+          </p>
+
+          <p class="small mb-0">
+            ניתן להגיש את היחידה רק לאחר מענה על כלל השאלות ובדיקת המענה. לחיצה על הכפתור תסמן את השלמת הלמידה ותשמור את
+            ההתקדמות שלך במערכת.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <!-- bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+
+  <!-- SCORM wrapper -->
+  <script src="SCORM_API_wrapper.js"></script>
+
+  <!-- main JS -->
+  <script src="main.js"></script>
+
+
+  <!-- Submit Modal (single modal, two states: loading / success) -->
+  <div class="modal fade" id="modal-submit" tabindex="-1" aria-labelledby="modalSubmitLabel" aria-hidden="true"
+    data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+
+        <!-- State: Loading -->
+        <div id="state-loading" class="p-5">
+          <div class="spinner-border mb-3" role="status" aria-hidden="true"></div>
+          <p id="modalSubmitLabel" class="mb-0">שולחים נתונים ל־LMS…</p>
+        </div>
+
+        <!-- State: Success (hidden initially) -->
+        <div id="state-success" class="d-none">
+          <div class="modal-header">
+            <h5 class="modal-title">ההגשה נקלטה</h5>
+            <button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            הנתונים נשלחו בהצלחה. ניתן לסגור את החלון ולחזור לאתר הקורס.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-brand" data-bs-dismiss="modal">סגירה</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
